@@ -1,0 +1,24 @@
+# Dune build output and local opam switches
+_build/
+_opam/
+
+# OCaml compiler output
+*.cmi
+*.cmo
+*.cmx
+*.cmt
+*.cmti
+*.cma
+*.cmxa
+*.cmxs
+*.o
+*.a
+*.annot
+*.exe
+*.byte
+*.native
+
+# Local tooling state and generated install manifests
+.merlin
+.ocamlinit
+*.install
