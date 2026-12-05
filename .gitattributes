@@ -1,0 +1,60 @@
+# Exclude build-system boilerplate from GitHub language statistics and collapse
+# it in diffs. Patterns without slashes apply at every directory depth.
+
+# OCaml / Dune / opam
+dune linguist-generated=true
+dune-project linguist-generated=true
+dune-workspace linguist-generated=true
+jbuild linguist-generated=true
+*.opam linguist-generated=true
+
+# Make / CMake / Autotools
+[Mm]akefile linguist-generated=true
+GNUmakefile linguist-generated=true
+Makefile.* linguist-generated=true
+*.mk linguist-generated=true
+CMakeLists.txt linguist-generated=true
+*.cmake linguist-generated=true
+CMakePresets.json linguist-generated=true
+configure linguist-generated=true
+configure.ac linguist-generated=true
+Makefile.am linguist-generated=true
+Makefile.in linguist-generated=true
+aclocal.m4 linguist-generated=true
+
+# Ninja / Meson
+*.ninja linguist-generated=true
+meson.build linguist-generated=true
+meson_options.txt linguist-generated=true
+meson.options linguist-generated=true
+
+# Rust / Cargo
+Cargo.toml linguist-generated=true
+Cargo.lock linguist-generated=true
+
+# Java / Gradle / Maven
+*.gradle linguist-generated=true
+*.gradle.kts linguist-generated=true
+gradle.properties linguist-generated=true
+gradle-wrapper.properties linguist-generated=true
+gradlew linguist-generated=true
+gradlew.bat linguist-generated=true
+pom.xml linguist-generated=true
+
+# Bazel
+BUILD linguist-generated=true
+BUILD.bazel linguist-generated=true
+WORKSPACE linguist-generated=true
+WORKSPACE.bazel linguist-generated=true
+MODULE.bazel linguist-generated=true
+MODULE.bazel.lock linguist-generated=true
+*.bzl linguist-generated=true
+
+# JavaScript package manifests and lockfiles
+package.json linguist-generated=true
+package-lock.json linguist-generated=true
+npm-shrinkwrap.json linguist-generated=true
+yarn.lock linguist-generated=true
+pnpm-lock.yaml linguist-generated=true
+bun.lock linguist-generated=true
+bun.lockb linguist-generated=true
